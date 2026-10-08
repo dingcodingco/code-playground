@@ -39,7 +39,7 @@ resource "aws_db_instance" "main" {
   identifier = "${var.project_name}-db"
 
   engine         = "postgres"
-  engine_version = "15.7"
+  engine_version = "15"
   instance_class = var.rds_instance_class
 
   allocated_storage     = var.rds_allocated_storage
